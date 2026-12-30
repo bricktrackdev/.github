@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://www.bricktrack.dev"><img src="https://raw.githubusercontent.com/bricktrackdev/.github/main/profile/banner.png" alt="BrickTrack – LEGO Price Tracker API prices, history and alerts" width="100%"></a>
+  <a href="https://www.bricktrack.dev?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=org-profile"><img src="https://raw.githubusercontent.com/bricktrackdev/.github/main/profile/banner.png" alt="BrickTrack – LEGO Price Tracker API prices, history and alerts" width="100%"></a>
 </p>
 
 <p align="center">
 
-[![Website](https://img.shields.io/badge/Website-bricktrack.dev-111827)](https://www.bricktrack.dev) [![Get API key](https://img.shields.io/badge/Get%20an%20API%20key-111827)](https://www.bricktrack.dev/signup) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://www.bricktrack.dev/docs)
+[![Website](https://img.shields.io/badge/Website-bricktrack.dev-111827)](https://www.bricktrack.dev?utm_source=github&utm_medium=referral&utm_campaign=org-profile) [![Get API key](https://img.shields.io/badge/Get%20an%20API%20key-111827)](https://www.bricktrack.dev/signup?utm_source=github&utm_medium=referral&utm_campaign=org-profile) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://www.bricktrack.dev/docs?utm_source=github&utm_medium=referral&utm_campaign=org-profile)
 
 </p>
 
@@ -50,8 +50,8 @@ Use BrickTrack from your own language with a typed client:
 
 ### Tools
 
-[MCP server](https://www.bricktrack.dev/api/mcp) · [Claude plugin](https://github.com/bricktrackdev/bricktrack-plugin) · [API docs](https://www.bricktrack.dev/docs) · [OpenAPI](https://www.bricktrack.dev/openapi.json)
+[MCP server](https://www.bricktrack.dev/api/mcp) · [Claude plugin](https://github.com/bricktrackdev/bricktrack-plugin) · [API docs](https://www.bricktrack.dev/docs?utm_source=github&utm_medium=referral&utm_campaign=org-profile) · [OpenAPI](https://www.bricktrack.dev/openapi.json)
 
 ---
 
-📚 [API reference](https://www.bricktrack.dev/docs) · 🔑 [Get your API key](https://www.bricktrack.dev/signup) · 🌐 [www.bricktrack.dev](https://www.bricktrack.dev)
+📚 [API reference](https://www.bricktrack.dev/docs?utm_source=github&utm_medium=referral&utm_campaign=org-profile) · 🔑 [Get your API key](https://www.bricktrack.dev/signup?utm_source=github&utm_medium=referral&utm_campaign=org-profile) · 🌐 [www.bricktrack.dev](https://www.bricktrack.dev?utm_source=github&utm_medium=referral&utm_campaign=org-profile)
